@@ -1,0 +1,27 @@
+# Main CS188 GridWorld experiment configuration (Mode A analytical MDP & Mode B Model-Based RL)
+
+# Environment parameters
+gamma: 0.9
+noise: 0.2
+living_reward: 0.0
+
+# Solver convergence parameters (strict dual AND criterion)
+abs_tol: 1.0e-8
+rel_tol_pct: 1.0e-6
+max_iterations: 10000
+
+# Deterministic random seed
+seed: 42
+
+# Mode B empirical model estimation parameters
+empirical_samples_per_sa: 10000
+empirical_sample_sweep: [50, 100, 500, 1000, 5000, 10000]
+empirical_sampling_mode: "uniform"
+
+# Monte Carlo policy evaluation parameters
+mc_episodes: 10000
+mc_max_steps: 200
+
+# Reporting and figure export parameters
+report_image_format: "svg"
+output_dir: "outputs/final_report"
